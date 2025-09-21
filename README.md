@@ -44,6 +44,21 @@ $ npm run start:dev
 $ npm run start:prod
 ```
 
+## Run and lauch the DB
+```bash
+# Launch PostgreSQL container
+$ docker-compose up -d
+
+# Check running containers
+$ docker-compose ps
+
+# Stop containers but keep the data
+$ docker-compose down
+
+# Stop containers and remove the volume (data will be deleted)
+$ docker-compose down -v
+```
+
 ## Run tests
 
 ```bash
